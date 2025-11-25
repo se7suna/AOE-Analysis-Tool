@@ -1,0 +1,14 @@
+# ninja log v6
+4	600	7771831504109362	AOEManager_autogen/timestamp	74282bcc42af4557
+4	600	7771831504109362	AOEManager_autogen/mocs_compilation.cpp	74282bcc42af4557
+4	600	7771831504109362	C:/Users/20322/Documents/2_coding/qt/AOEManager/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/AOEManager_autogen/timestamp	74282bcc42af4557
+4	600	7771831504109362	C:/Users/20322/Documents/2_coding/qt/AOEManager/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/AOEManager_autogen/mocs_compilation.cpp	74282bcc42af4557
+610	1153	7771831504790319	CMakeFiles/AOEManager.dir/AOEGraph.cpp.obj	fa1859e3cdf01ea5
+605	2342	7771831504736357	CMakeFiles/AOEManager.dir/main.cpp.obj	f6455e1e12c50621
+603	2431	7771831504724878	CMakeFiles/AOEManager.dir/AOEManager_autogen/mocs_compilation.cpp.obj	5dac7ee806de346c
+612	2455	7771831504810152	CMakeFiles/AOEManager.dir/help.cpp.obj	74db9872ab78e8c7
+608	2586	7771831504768650	CMakeFiles/AOEManager.dir/widget.cpp.obj	10cee40f8fceb6f7
+617	2628	7771831504854625	CMakeFiles/AOEManager.dir/compute.cpp.obj	40041f1303343394
+619	2720	7771831504874655	CMakeFiles/AOEManager.dir/show.cpp.obj	109e8689a0b3ff8f
+614	2765	7771831504830192	CMakeFiles/AOEManager.dir/edit.cpp.obj	b466a3ae3d06633e
+2766	3169	7771831526329226	AOEManager.exe	4a23ca4bfa8e3678
